@@ -63,6 +63,12 @@
             "collection": "super-73-graphics"
           }
         },
+        "featured_collection_qnByGq": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "kukirin-graphics"
+          }
+        },
         "featured_collection_EmcX37": {
           "type": "featured_collection",
           "settings": {
@@ -108,6 +114,7 @@
         "featured_collection_8pEPNh",
         "featured_collection_RXUETj",
         "featured_collection_xFDL9x",
+        "featured_collection_qnByGq",
         "featured_collection_EmcX37",
         "featured_collection_Ccgnhn",
         "featured_collection_aj7U9V",
